@@ -1486,7 +1486,7 @@ CREATE TABLE area_trabalho (
 	PRIMARY KEY (identificador)
 );
 
-SELECT AddGeometryColumn ('public','area_trabalho','geometria',3763,'POLYGON',2);
+SELECT AddGeometryColumn ('public','area_trabalho','geometria',3763,'MULTIPOLYGON',2);
 ALTER TABLE area_trabalho ALTER COLUMN geometria SET NOT NULL;
 
 CREATE TABLE valor_nivel_de_detalhe (
