@@ -3,16 +3,10 @@
  */
 
 /**
- * Criar base de dados em Windows
+ * Criar base de dados
  */
 
-CREATE DATABASE recart WITH ENCODING 'UTF8' LC_COLLATE='Portuguese_Portugal' LC_CTYPE='Portuguese_Portugal' TEMPLATE='template0';
-
-/**
- * Criar base de dados em Linux
-
-CREATE DATABASE recart WITH ENCODING 'UTF8' LC_COLLATE='pt_PT.UTF-8' LC_CTYPE='pt_PT.UTF-8' TEMPLATE='template0';
- */
+CREATE DATABASE recart WITH ENCODING 'UTF8' LOCALE_PROVIDER icu ICU_LOCALE 'pt-PT' LC_COLLATE='C' LC_CTYPE='C' TEMPLATE template0;
 
 /**
  * Conectar a base de dados recart
